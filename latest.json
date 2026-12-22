@@ -1,11 +1,11 @@
 {
-  "version": "1.0.28",
-  "tag": "v1.0.28",
-  "releaseNotes": "Mk Automotion v1.0.28 (All-in-One Final Release): Business Manager (System User Token) direct bulk Page posting, Same-Device (Local) HTTPS callback fix with auto-return (no URL Blocked), Android single-file folder video delete after upload (or keep & skip with no duplicates) + All Files Access helper, and Word/Document title & hashtags file parser (.txt, .docx, .doc, .odt, .rtf, .md, .csv, .html).",
-  "publishedAt": "2026-12-22T15:45:00Z",
-  "releaseUrl": "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/tag/v1.0.28",
-  "windowsUrl": "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/download/v1.0.28/Mk-Automotion-Setup-1.0.28.exe",
-  "windowsSize": 84659979,
-  "androidUrl": "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/download/v1.0.28/Mk-Automotion-Mobile.apk",
-  "androidSize": 102771479
+  "version": "1.0.29",
+  "tag": "v1.0.29",
+  "releaseNotes": "Mk Automotion v1.0.29: Bulk multi-file cookies upload (1 to 20+ .txt files at once, PC & Mobile) with auto-dedupe keeping existing cookies safe, per-platform delete chips & Reset Cooldowns, plus Free No-Cookie YouTube Backup Engine (Piped + Invidious + android_vr/tv_embedded/ios/mediaconnect failover).",
+  "publishedAt": "2026-12-22T20:42:00Z",
+  "releaseUrl": "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/tag/v1.0.29",
+  "windowsUrl": "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/download/v1.0.29/Mk-Automotion-Setup-1.0.29.exe",
+  "windowsSize": 84662144,
+  "androidUrl": "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/download/v1.0.29/Mk-Automotion-Mobile.apk",
+  "androidSize": 102776603
 }
