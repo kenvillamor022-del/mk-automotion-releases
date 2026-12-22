@@ -1,11 +1,11 @@
 {
-  "version": "1.0.29",
-  "tag": "v1.0.29",
-  "releaseNotes": "Mk Automotion v1.0.29: Bulk multi-file cookies upload (1 to 20+ .txt files at once, PC & Mobile) with auto-dedupe keeping existing cookies safe, per-platform delete chips & Reset Cooldowns, plus Free No-Cookie YouTube Backup Engine (Piped + Invidious + android_vr/tv_embedded/ios/mediaconnect failover).",
-  "publishedAt": "2026-12-22T20:42:00Z",
-  "releaseUrl": "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/tag/v1.0.29",
-  "windowsUrl": "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/download/v1.0.29/Mk-Automotion-Setup-1.0.29.exe",
-  "windowsSize": 84662144,
-  "androidUrl": "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/download/v1.0.29/Mk-Automotion-Mobile.apk",
-  "androidSize": 102776603
+  "version": "1.0.30",
+  "tag": "v1.0.30",
+  "releaseNotes": "Mk Automotion v1.0.30: Fixed Android 'I/O operation on closed file' & HTTP 403 fragment 1 download crashes across all devices (removed --no-part/--concurrent-fragments, added yt-dlp lock + auto-repair + _NIGHTLY update + writable download dir validation + cookie-safe YT client split + synchronized tick lock), added pure native Direct YouTube InnerTube Backup Engine (zero Python / zero yt-dlp / zero cookies), and added per-cookie Active/Expired/Cooldown status detection with individual delete and 1-click Delete Expired in Settings (PC & Mobile).",
+  "publishedAt": "2026-12-22T21:27:00Z",
+  "releaseUrl": "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/tag/v1.0.30",
+  "windowsUrl": "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/download/v1.0.30/Mk-Automotion-Setup-1.0.30.exe",
+  "windowsSize": 84665724,
+  "androidUrl": "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/download/v1.0.30/Mk-Automotion-Mobile.apk",
+  "androidSize": 101416688
 }
