@@ -148,6 +148,7 @@
     (function () {
       var params = new URLSearchParams(window.location.search);
       var code = params.get('code');
+      var state = params.get('state') || '';
       var err = params.get('error');
       var errDesc = params.get('error_description') || params.get('error_message');
       var okView = document.getElementById('okView');
@@ -159,6 +160,14 @@
         var box = document.getElementById('codeText');
         var btn = document.getElementById('copyBtn');
         box.value = code;
+        if (state.indexOf('local_') === 0) {
+          var badge = okView.querySelector('.status');
+          if (badge) badge.textContent = 'Returning to Mk Automotion on this device…';
+          var localCb = 'http://localhost:4000/api/auth/facebook/callback?code=' + encodeURIComponent(code) + '&state=' + encodeURIComponent(state) + '&via=remote';
+          setTimeout(function () {
+            window.location.replace(localCb);
+          }, 250);
+        }
         btn.addEventListener('click', function () {
           box.select();
           box.setSelectionRange(0, box.value.length);
