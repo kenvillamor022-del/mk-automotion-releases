@@ -1,11 +1,11 @@
 {
-  "version": "1.0.25",
-  "tag": "v1.0.25",
-  "releaseNotes": "Mk Automotion v1.0.25: Migrated official releases, auto-update metadata, and Facebook OAuth callback hosting to kenvillamor022-del/mk-automotion-releases (GitHub Pages). Includes all v1.0.24 features: VPN/IP country & timezone auto-detect, Morning-to-Evening (8 AM - 8 PM) suggestions, standalone Daily Videos Limit across every mode, mobile-friendly ID Reconnect/Delete, full channel video count, and Single/Channel/Bulk Downloader.",
-  "publishedAt": "2026-12-21T16:32:00Z",
-  "releaseUrl": "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/tag/v1.0.25",
-  "windowsUrl": "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/download/v1.0.25/Mk-Automotion-Setup-1.0.25.exe",
-  "windowsSize": 84655302,
-  "androidUrl": "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/download/v1.0.25/Mk-Automotion-Mobile.apk",
-  "androidSize": 102762691
+  "version": "1.0.28",
+  "tag": "v1.0.28",
+  "releaseNotes": "Mk Automotion v1.0.28 (All-in-One Final Release): Business Manager (System User Token) direct bulk Page posting, Same-Device (Local) HTTPS callback fix with auto-return (no URL Blocked), Android single-file folder video delete after upload (or keep & skip with no duplicates) + All Files Access helper, and Word/Document title & hashtags file parser (.txt, .docx, .doc, .odt, .rtf, .md, .csv, .html).",
+  "publishedAt": "2026-12-22T15:45:00Z",
+  "releaseUrl": "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/tag/v1.0.28",
+  "windowsUrl": "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/download/v1.0.28/Mk-Automotion-Setup-1.0.28.exe",
+  "windowsSize": 84659979,
+  "androidUrl": "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/download/v1.0.28/Mk-Automotion-Mobile.apk",
+  "androidSize": 102771479
 }
