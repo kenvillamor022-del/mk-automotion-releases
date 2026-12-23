@@ -1,11 +1,11 @@
 {
-  "version": "1.0.30",
-  "tag": "v1.0.30",
-  "releaseNotes": "Mk Automotion v1.0.30: Fixed Android 'I/O operation on closed file' & HTTP 403 fragment 1 download crashes across all devices (removed --no-part/--concurrent-fragments, added yt-dlp lock + auto-repair + _NIGHTLY update + writable download dir validation + cookie-safe YT client split + synchronized tick lock), added pure native Direct YouTube InnerTube Backup Engine (zero Python / zero yt-dlp / zero cookies), and added per-cookie Active/Expired/Cooldown status detection with individual delete and 1-click Delete Expired in Settings (PC & Mobile).",
-  "publishedAt": "2026-12-22T21:27:00Z",
-  "releaseUrl": "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/tag/v1.0.30",
-  "windowsUrl": "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/download/v1.0.30/Mk-Automotion-Setup-1.0.30.exe",
-  "windowsSize": 84665724,
-  "androidUrl": "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/download/v1.0.30/Mk-Automotion-Mobile.apk",
-  "androidSize": 101416688
+  "version": "1.0.31",
+  "tag": "v1.0.31",
+  "releaseNotes": "Mk Automotion v1.0.31: Added NewPipeExtractor v0.26.5 pure Java HD/4K YouTube engine (Android), In-App Browser Login auto-cookies (PC real Chrome/Edge CDP auto-capture + Android WebView with X-Requested-With stripped & Firefox UA + UA toggle), One-Click Check All Cookies Now, Custom Thumbnail / Video Cover, Cookies included in Backup/Restore, FB Page Auto-Shield (#368 spam/block protection), Auto-Clean Caption, and Optional per-page Pre-Upload HD/2K/4K Render.",
+  "publishedAt": "2026-12-23T14:46:35Z",
+  "releaseUrl": "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/tag/v1.0.31",
+  "windowsUrl": "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/download/v1.0.31/Mk-Automotion-Setup-1.0.31.exe",
+  "windowsSize": 84675719,
+  "androidUrl": "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/download/v1.0.31/Mk-Automotion-Mobile.apk",
+  "androidSize": 102999409
 }
