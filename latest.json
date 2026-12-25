@@ -1,11 +1,10 @@
 {
-  "version": "1.0.31",
-  "tag": "v1.0.31",
-  "releaseNotes": "Mk Automotion v1.0.31: Added NewPipeExtractor v0.26.5 pure Java HD/4K YouTube engine (Android), In-App Browser Login auto-cookies (PC real Chrome/Edge CDP auto-capture + Android WebView with X-Requested-With stripped & Firefox UA + UA toggle), One-Click Check All Cookies Now, Custom Thumbnail / Video Cover, Cookies included in Backup/Restore, FB Page Auto-Shield (#368 spam/block protection), Auto-Clean Caption, and Optional per-page Pre-Upload HD/2K/4K Render.",
-  "publishedAt": "2026-12-23T14:46:35Z",
-  "releaseUrl": "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/tag/v1.0.31",
-  "windowsUrl": "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/download/v1.0.31/Mk-Automotion-Setup-1.0.31.exe",
-  "windowsSize": 84675719,
-  "androidUrl": "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/download/v1.0.31/Mk-Automotion-Mobile.apk",
-  "androidSize": 102999409
+    "version":  "1.0.32",
+    "tag":  "v1.0.32",
+    "title":  "Mk Automotion v1.0.32",
+    "publishedAt":  "2026-12-25T16:10:39Z",
+    "url":  "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/tag/v1.0.32",
+    "exeUrl":  "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/download/v1.0.32/Mk-Automotion-Setup-1.0.32.exe",
+    "apkUrl":  "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/download/v1.0.32/Mk-Automotion-Mobile.apk",
+    "notes":  "Manual Post Original vs Custom Title, reliable device video auto-delete after upload (PC + Android), upgraded Analytics Followers Growth Graph \u0026 Top Pages Leaderboard + 6h auto sync, Smart Internet/VPN offline pause \u0026 auto-resume, complete English A-to-Z Meta Developer App guide, first-attempt HD/4K download fix, and clean channel scanner fix."
 }
