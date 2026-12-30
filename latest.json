@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.35",
-    "tag":  "v1.0.35",
-    "publishedAt":  "2026-12-28T19:27:31Z",
-    "releaseUrl":  "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/tag/v1.0.35",
-    "windowsUrl":  "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/download/v1.0.35/Mk-Automotion-Setup-1.0.35.exe",
-    "windowsSize":  84787955,
-    "androidUrl":  "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/download/v1.0.35/Mk-Automotion-Mobile.apk",
-    "androidSize":  103081329,
-    "releaseNotes":  "Custom shaped transparent MK logo (PC \u0026 Mobile); fixed Dashboard black screen \u0026 1s lag (ErrorBoundary, no-store index.html, GPU-sandbox \u0026 auto-reload recovery); WhatsApp notifications \u0026 automatic 24h morning summary moved to Settings (10m auto-retry); Group Manager zero-API Bulk Import, Page-to-Groups Cross-Share \u0026 Share Runner; IP/VPN glitch fixes (IPv4-first DNS, resetConnections, real HTTPS online probe, 2-strike Kill Switch debounce, live ?force=1 IP refresh); Smart Auto-Comment fix (pages_manage_engagement, async retry, clickable links); Unified Comment Inbox, Calendar, Bulk Links, Tags/Clone, 4 Accent Themes, CSV/PDF Analytics, \u0026 optional Pro features (default OFF)."
+    "version":  "1.1.0",
+    "tag":  "v1.1.0",
+    "publishedAt":  "2026-12-30T18:30:13Z",
+    "releaseUrl":  "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/tag/v1.1.0",
+    "windowsUrl":  "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/download/v1.1.0/Mk-Automotion-Setup-1.1.0.exe",
+    "windowsSize":  84796977,
+    "androidUrl":  "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/download/v1.1.0/Mk-Automotion-Mobile.apk",
+    "androidSize":  103093617,
+    "releaseNotes":  "Anti-lag overhaul (PC \u0026 Mobile), dedicated Next Scheduled Post card on Dashboard, AI Content Label default ON everywhere (toggleable OFF), Automation Setup defaults (Daily limit 3, Newest first), plus Website Work, Caption/Comment links, Queue page filter, Analytics direct FB links, 4 time presets \u0026 per-source pull mode."
 }
