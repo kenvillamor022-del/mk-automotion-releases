@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.0",
-    "tag":  "v1.1.0",
-    "publishedAt":  "2026-12-30T18:30:13Z",
-    "releaseUrl":  "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/tag/v1.1.0",
-    "windowsUrl":  "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/download/v1.1.0/Mk-Automotion-Setup-1.1.0.exe",
-    "windowsSize":  84796977,
-    "androidUrl":  "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/download/v1.1.0/Mk-Automotion-Mobile.apk",
-    "androidSize":  103093617,
-    "releaseNotes":  "Anti-lag overhaul (PC \u0026 Mobile), dedicated Next Scheduled Post card on Dashboard, AI Content Label default ON everywhere (toggleable OFF), Automation Setup defaults (Daily limit 3, Newest first), plus Website Work, Caption/Comment links, Queue page filter, Analytics direct FB links, 4 time presets \u0026 per-source pull mode."
+    "version":  "1.1.3",
+    "tag":  "v1.1.3",
+    "publishedAt":  "2027-01-01T13:27:43Z",
+    "releaseUrl":  "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/tag/v1.1.3",
+    "windowsUrl":  "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/download/v1.1.3/Mk-Automotion-Setup-1.1.3.exe",
+    "windowsSize":  84810744,
+    "androidUrl":  "https://github.com/kenvillamor022-del/mk-automotion-releases/releases/download/v1.1.3/Mk-Automotion-Mobile.apk",
+    "androidSize":  103114097,
+    "releaseNotes":  "Website Work Multi-Page Manual Poster (Image, Video/Reel, Link Card, Story, Caption \u0026 Comment links, Check Comment Permission, Safe Auto-Spread, Persistent Pages, Strict Image-Article Link Pairing), Total Anti-Ban Safety Armor (3m Page gap, 60s ID gap, Auto-Shield, 2-Strike Domain Circuit-Breaker, Unique Image Hash per Page, Comment Variation/Spintax), Delete Posts Anti-Spam Multi-Page Cleaner, Bulletproof Comment Fix, Clipboard Image Paste, and Mobile Queue Search Fix."
 }
